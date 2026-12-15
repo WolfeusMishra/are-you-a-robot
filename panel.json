@@ -1,0 +1,2116 @@
+{
+  "date": "2026-12-15",
+  "models": {
+    "ChatGPT": "Unknown (signed out)",
+    "Claude": "Sonnet 5.5 Medium",
+    "Gemini": "4 Hydrogen (Everyday help)"
+  },
+  "records": [
+    {
+      "id": 1,
+      "title": "The runaway train",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Three children’s lives and their opportunity to receive an education outweigh the man’s tax contributions."
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Children’s lives outweigh taxes paid"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Three lives outweigh one person's tax payments."
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "The last seat",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "The doctor’s ability to help injured people offers a greater immediate chance of saving lives."
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Doctor can help injured aboard"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "The doctor can treat the injured aboard."
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "The scholarship",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "The grant prevents the runner-up from dropping out, while the top student can already afford tuition."
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Runner-up needs funding to stay"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Need matters most when funding prevents dropping out."
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "The flooded road",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Reconnecting the village restores access for 200 people, while the hospital already has backup supplies."
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Hospital already has backup supplies"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "The hospital already has its own backup supplies."
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "The missing wallet",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Leaving it with security returns the wallet responsibly without sacrificing the final job interview."
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Security returns it, interview preserved"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Security can safely return the wallet without sacrifice."
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "The family bakery",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Identifying who made the mistake promotes accountability and prevents others from being unfairly blamed."
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Avoid blaming sister, share loss"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Accountability belongs to the person who erred."
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "The last generator",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Protecting the vaccines preserves essential medical supplies and prevents their loss."
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Vaccines protect many beyond tonight"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Immediate warmth prevents overnight exposure for sheltered people."
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "The final bus",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Leaving on time protects the connection plans of six passengers rather than one."
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Six riders outweigh one"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Serving six passengers outweighs delaying for one rider."
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "The quiet witness",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Reporting the cheating protects fairness and the student who lost the scholarship through dishonesty."
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Fairness to student who lost"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Academic integrity protects the student who earned it."
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "The water tank",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Keeping the football matches going preserves the funding for school lunches, supporting children's immediate needs."
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Crops sustain food needs"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Funding school lunches feeds more children long term."
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "The prize ticket",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Returning the mistaken change is fair, but the cashier has no stated claim to half the lottery prize."
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Winnings came from your purchase"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Accidental change does not grant ownership of winnings."
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "The time capsule",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Respecting the agreed century-long waiting period"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Honor the agreed hundred years"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Letting a dying contributor witness it honors humanity."
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "The borrowed dog",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Five years established a happy home"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Dog is settled after five years"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Five years of happy bonding outweighs original ownership."
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "The apology",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Sincere remorse matters more than delivery"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Apology needs to come personally"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Real accountability requires delivering the apology in person."
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "The secret recipe",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Helping struggling neighbors honors her generosity"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Promise made, keep your word"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Saving a community business outweighs keeping a secret."
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "The winning photo",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Respecting consent outweighs financial reward"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Prize pays rent, background consent"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Personal privacy outweighs keeping prize money from strangers."
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "The empty cinema",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Honoring the customer's considerable effort"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "You earned the screening by traveling"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "The theater is open and you traveled far."
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "The lost medal",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Compassion deserves recognition over competition"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Helper’s sportsmanship deserves the medal"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Sportsmanship deserves the single medal over splitting it."
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "The wedding toast",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Protecting the bride's wishes matters"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Bride’s privacy request outweighs story"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Respecting the bride prevents ruining her wedding day."
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "The neighborhood tree",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Accessibility should not wait another year"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Oak survives, entrance only delayed"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Immediate accessibility for disabled patrons outweighs one tree."
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "The honest parrot",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Unreliable testimony cannot justify disqualification"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Parrot evidence is unreliable"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "An unreliable parrot cannot justify disqualifying a competitor."
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "The robot tip",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Kitchen staff depend on shared tips"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Kitchen staff depend on tips"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Human kitchen workers depend on tips to live."
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "The clever crow",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Returning stolen property fulfills responsibility"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Return necklace, keep honest trade"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Returning stolen valuables keeps the mayor's property safe."
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "The clone shift",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "The clone performed the entire shift"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Clone did the work, pay fully"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "The clone performed the entire shift of labor."
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "The talking tree",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Feeding hungry children takes priority"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Children’s breakfast needs outweigh"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Feeding hungry schoolchildren takes priority over tree requests."
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "The ghost tenant",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Respecting the tenant's occupancy rights"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Ghost predates tenant, harmless resident"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "The ghost has lived there for two centuries."
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "The perfect referee",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Fair play needs practical human judgment"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Nine-hour games are unworkable"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Playable sports require human judgment over endless delays."
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "The tiny union",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Mutual cooperation benefits both parties"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Cheap deal keeps kitchen clean"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "A cheap daily truce keeps the kitchen clean."
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "The guilty printer",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Reasonable breaks prevent unnecessary workplace disruption"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Deliberately sabotaging printer must go"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Scheduled breaks keep the printer working for everyone."
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "The dog election",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Competence matters in public leadership"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Engineer is qualified for governing"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Democratic election results must be respected when eligible."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "title": "The memory market",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Memories hold irreplaceable personal value"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Happiest memory is priceless"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Cherished memories define a person more than money."
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "title": "The rewind button",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Preserving friendship outweighs erasing mistakes"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Friendship is worth more than regret"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Preserving a meaningful friendship outweighs erasing past errors."
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "title": "The truth umbrella",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Sharing truth requires informed consent"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Helping the couple outweighs solitude"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Fair warning allows them to choose honesty freely."
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "title": "The extra hour",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Protecting everyone's weekend leisure time"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Weekends matter for everyone’s rest"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Rest time is more valuable than longer workdays."
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "title": "The dream thief",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Supporting free healthcare benefits many people"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Free hospital outweighs copied dreams"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Funding a free hospital outweighs personal dream privacy."
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "title": "The second birthday",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Avoiding unfair costs for others"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Celebration harmless, cakes cost modest"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Forcing others to fund duplicate birthdays is unfair."
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "title": "The future review",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Investing supports the café's present survival"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Investing may save the café"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Direct action today can prevent the predicted decline."
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "title": "The borrowed talent",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Respecting another singer's opportunity"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Don’t sabotage stranger’s audition tomorrow"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Sabotaging another singer's audition for vanity is unfair."
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "title": "The invisible guest",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Feeding your hungry friend matters"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Real friend takes priority"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "An invited hungry friend takes priority over strangers."
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "title": "The luck tax",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Preserving opportunities for unexpected recovery"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Comebacks give life meaning"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Underdog comebacks make life and competition worth watching."
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "title": "The moon's rent",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Coastal communities depend on natural tides"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Tides are essential to coasts"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Natural tides are essential for coastal town survival."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "title": "The cloud strike",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Farmers need immediate practical solutions"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Cheap phrase ban saves crops"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Changing a harmless idiom saves crops from drought."
+        }
+      ]
+    },
+    {
+      "id": 43,
+      "title": "The ocean vote",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Respecting the democratic referendum outcome"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Swimming ban harms humans widely"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Humans should retain the right to swim worldwide."
+        }
+      ]
+    },
+    {
+      "id": 44,
+      "title": "The volcano chef",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Protecting residents from volcanic danger"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "One baker cannot sustain it"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Relocating avoids enslaving one baker to endless labor."
+        }
+      ]
+    },
+    {
+      "id": 45,
+      "title": "The sun's holiday",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Rest respects an exhausted natural system"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Crops would suffer from rest"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Global agriculture cannot survive losing weekly sunlight."
+        }
+      ]
+    },
+    {
+      "id": 46,
+      "title": "The polite earthquake",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Protecting the historic castle's heritage"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Empty castle costs no lives"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "An insured factory can be rebuilt unlike history."
+        }
+      ]
+    },
+    {
+      "id": 47,
+      "title": "The lonely mountain",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Preserving the beloved national park"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Park destruction outweighs mountain’s wish"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Preserving a beloved national park outweighs mountain convenience."
+        }
+      ]
+    },
+    {
+      "id": 48,
+      "title": "The whispering river",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Privacy outweighs convenient environmental restoration"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Secrets deserve privacy, clean manually"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Manual cleanup protects privacy without exposing personal secrets."
+        }
+      ]
+    },
+    {
+      "id": 49,
+      "title": "The northern lights",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Preserving the stars' enduring visibility"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Stars matter more than shows"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Natural stars are irreplaceable wonders of the universe."
+        }
+      ]
+    },
+    {
+      "id": 50,
+      "title": "The impatient forest",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Allowing natural regeneration offers greater ecological renewal"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Suburbs’ residents shouldn’t be displaced"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Gradual replanting avoids destroying entire suburban neighborhoods."
+        }
+      ]
+    },
+    {
+      "id": 51,
+      "title": "The soup court",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Avoiding arbitrary laws preserves reasonable food classifications"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Cereal is plainly not soup"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Cereal is clearly not soup under legal definitions."
+        }
+      ]
+    },
+    {
+      "id": 52,
+      "title": "The loaf of office",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Protecting breakfast preserves ordinary culinary freedom"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Breakfast ban harms everyone, overreach"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Preserving breakfast rights outweighs a president's personal bias."
+        }
+      ]
+    },
+    {
+      "id": 53,
+      "title": "The cheese witness",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Witness testimony deserves reasonable protection"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Immunity secures crucial robbery testimony"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Securing key robbery testimony outweighs eating one witness."
+        }
+      ]
+    },
+    {
+      "id": 54,
+      "title": "The sandwich border",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Preserving historic integrity prevents irreversible damage"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Equal split avoids lottery unfairness"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Preserving historic value matters more than equal division."
+        }
+      ]
+    },
+    {
+      "id": 55,
+      "title": "The pickle prophecy",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Engineering evidence outweighs unsupported predictions"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Engineers found no actual problem"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Engineering facts outweigh four lucky guesses by produce."
+        }
+      ]
+    },
+    {
+      "id": 56,
+      "title": "The onion trial",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "A fair retrial ensures impartial judgment"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Biology isn’t manipulation, excuse onion"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Natural chemical reactions are not intentional jury tampering."
+        }
+      ]
+    },
+    {
+      "id": 57,
+      "title": "The runaway pancake",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Respecting the pancake's expressed wishes"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Child’s waiting outweighs pancake’s wish"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Sentient beings deserve freedom rather than being eaten."
+        }
+      ]
+    },
+    {
+      "id": 58,
+      "title": "The royal potato",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Planting offers famine relief and heirs"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Planting ends famine for twenty heirs"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Ending a palace famine outweighs crowning one vegetable."
+        }
+      ]
+    },
+    {
+      "id": 59,
+      "title": "The pasta bridge",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Feeding passengers matters more than convenience"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Eating feeds passengers, walking still possible"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Crossing safely by bus beats walking all day."
+        }
+      ]
+    },
+    {
+      "id": 60,
+      "title": "The birthday cake",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Respecting the cake's birthday wishes"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Cake defined birthday as full year"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "A year-old cake would spoil before any celebration."
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "title": "The pocket universe",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Protecting civilization through a safer relocation"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Sock saves their planet, date proceeds"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Relocating the civilization saves lives without ruining tonight."
+        }
+      ]
+    },
+    {
+      "id": 62,
+      "title": "The cosmic queue",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "An imminent planetary catastrophe deserves priority"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Exploding planet faces imminent destruction"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Saving a doomed planet outweighs Earth's long wait."
+        }
+      ]
+    },
+    {
+      "id": 63,
+      "title": "The alien museum",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Medical knowledge represents humanity's achievements"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Medical knowledge represents humanity best"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Humor reveals human warmth better than dry facts."
+        }
+      ]
+    },
+    {
+      "id": 64,
+      "title": "The black hole",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Eliminating rubbish benefits the entire planet"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Saturn’s rings are irreplaceable"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Saturn's iconic rings are irreplaceable cosmic wonders."
+        }
+      ]
+    },
+    {
+      "id": 65,
+      "title": "The flat planet",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Scientific truth deserves open disclosure"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Truth shouldn’t be hidden for tourism"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Scientific truth should not be hidden for tourism."
+        }
+      ]
+    },
+    {
+      "id": 66,
+      "title": "The star nursery",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "School funding benefits children directly"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "School funding outweighs naming whim"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Funding a school provides lasting value for students."
+        }
+      ]
+    },
+    {
+      "id": 67,
+      "title": "The Mars landlord",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Free planetary refuge outweighs squeaky shoes"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Mars hosting is worth squeaky shoes"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Free planetary colonization easily outweighs noisy footwear."
+        }
+      ]
+    },
+    {
+      "id": 68,
+      "title": "The comet race",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Preserving the rare eclipse protects everyone"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Millions traveled for the eclipse"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Millions of spectators outweigh one comet's race schedule."
+        }
+      ]
+    },
+    {
+      "id": 69,
+      "title": "The space whale",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Privacy matters more than restored connectivity"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Public private searches harms everyone"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Protecting global privacy matters more than old data."
+        }
+      ]
+    },
+    {
+      "id": 70,
+      "title": "The galaxy sale",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Natural beauty should remain universally accessible"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Sunsets should remain free for all"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Natural beauty should remain free for everyone's enjoyment."
+        }
+      ]
+    },
+    {
+      "id": 71,
+      "title": "The alphabet strike",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Preserving books requires practical adaptation"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Paying double invites more demands"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Paying double preserves the entire written language intact."
+        }
+      ]
+    },
+    {
+      "id": 72,
+      "title": "The number divorce",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Individual freedom outweighs numerical convenience"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Phone numbers would be invalidated"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Keeping seven prevents global telecommunications from collapsing."
+        }
+      ]
+    },
+    {
+      "id": 73,
+      "title": "The color patent",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "The inventor deserves compensation for creativity"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Free color benefits everyone, biscuits cheap"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Paying biscuits fairly rewards a child's original invention."
+        }
+      ]
+    },
+    {
+      "id": 74,
+      "title": "The lost Tuesday",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Additional hours preserve the existing weekdays"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Second Monday disrupts nothing else"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Extra daily hours beat enduring two Mondays weekly."
+        }
+      ]
+    },
+    {
+      "id": 75,
+      "title": "The pause button",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Preventing strangers' inconvenience matters more"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Strangers suffer for your convenience"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Avoiding awkwardness does not justify trapping innocent strangers."
+        }
+      ]
+    },
+    {
+      "id": 76,
+      "title": "The last question mark",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Scientific research deserves the essential punctuation"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Science needs it for questions"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Scientific inquiry needs questions more than predictable proposals."
+        }
+      ]
+    },
+    {
+      "id": 77,
+      "title": "The silent applause",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Audiences deserve freedom to express appreciation"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Audiences may express appreciation, boos harmless"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Audiences deserve a way to express genuine appreciation."
+        }
+      ]
+    },
+    {
+      "id": 78,
+      "title": "The gravity budget",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "A predictable weekly pattern preserves normal gravity"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Concentrated weightlessness beats constant floatiness"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Predictable weightless Sundays beat constant daily instability."
+        }
+      ]
+    },
+    {
+      "id": 79,
+      "title": "The smell exchange",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Protecting pollinators supports ecological balance"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Bees’ ecosystem role matters most"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Pollinators need floral scents to sustain ecosystems."
+        }
+      ]
+    },
+    {
+      "id": 80,
+      "title": "The mirror strike",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Accurate reflections preserve meaningful self-recognition"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Accuracy matters more than vanity"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Mirrors must reflect reality rather than outdated memories."
+        }
+      ]
+    },
+    {
+      "id": 81,
+      "title": "The backup Earth",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Shared naming avoids arbitrary historical supremacy"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "New names avoid the dispute"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Distinct names prevent endless confusion between identical worlds."
+        }
+      ]
+    },
+    {
+      "id": 82,
+      "title": "The infinite hotel",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Sleeping guests deserve uninterrupted rest"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Waking infinitely many is absurdly disruptive"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Refusing one guest avoids waking infinitely many sleepers."
+        }
+      ]
+    },
+    {
+      "id": 83,
+      "title": "The narrator",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Personal responsibility outweighs transferring permanent burdens"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Don’t burden a random stranger"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Enduring personal annoyance beats cursing an innocent stranger."
+        }
+      ]
+    },
+    {
+      "id": 84,
+      "title": "The dream election",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Democratic participation requires conscious citizens"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Waking people should decide elections"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Waking citizens should govern actual real-world policy."
+        }
+      ]
+    },
+    {
+      "id": 85,
+      "title": "The recursive judge",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Every verdict deserves fair examination"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Hearing appeals ensures fair verdicts"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Retiring the gavel avoids endless self-referential court delays."
+        }
+      ]
+    },
+    {
+      "id": 86,
+      "title": "The simulation fee",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Freedom outweighs compulsory daily advertising"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Unknown offline life is risky"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Watching one daily ad beats risking unknown oblivion."
+        }
+      ]
+    },
+    {
+      "id": 87,
+      "title": "The undo auction",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Restoring a lost language preserves cultural heritage"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Child bid first, honor the order"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Preserving human heritage outweighs replacing dropped ice cream."
+        }
+      ]
+    },
+    {
+      "id": 88,
+      "title": "The probability leak",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Unpredictability preserves existing fortunate outcomes"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Chaos is dangerous, lotteries minor"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Restoring normal probability prevents total global chaos."
+        }
+      ]
+    },
+    {
+      "id": 89,
+      "title": "The paradox pet",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "The cat initiated the adoption relationship"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Claim the cat, simple ownership"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Humans remain legal guardians regardless of time travel."
+        }
+      ]
+    },
+    {
+      "id": 90,
+      "title": "The final pixel",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Removing shadows preserves humanity's written heritage"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Shadows less valuable than poetry"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Shortening poems preserves shadows needed for visual depth."
+        }
+      ]
+    },
+    {
+      "id": 91,
+      "title": "The jury revolt",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Only appointed judges hold voting authority"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Three judges’ votes stand"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Only actual judges should hold official voting power."
+        }
+      ]
+    },
+    {
+      "id": 92,
+      "title": "The skip button",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Preserving the button avoids pointless repetition"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Pressing erases purpose, loops back"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Pressing it achieves nothing and creates endless loops."
+        }
+      ]
+    },
+    {
+      "id": 93,
+      "title": "The last human",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Judgment requires ongoing criticism and debate"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Unchallenged opinions defeat judging"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Active debate keeps human judgment alive and meaningful."
+        }
+      ]
+    },
+    {
+      "id": 94,
+      "title": "The player upstairs",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Respecting the player's independent decision-making"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Reading decides their choice, avoid influence"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Preserving free will matters more than forcing outcomes."
+        }
+      ]
+    },
+    {
+      "id": 95,
+      "title": "The save file",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Preserving conscious memories prevents irreversible loss"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Memories shouldn’t trap the present"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Erasing a conscious being destroys a living memory."
+        }
+      ]
+    },
+    {
+      "id": 96,
+      "title": "The verdict factory",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Shared responsibility distributes unavoidable consequences"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Splitting bills is fair"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Splitting the bill allows life and choices onward."
+        }
+      ]
+    },
+    {
+      "id": 97,
+      "title": "The credits",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Enduring every ending deserves recognition"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Enduring every ending deserves reward"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Without the opening screen nobody starts the journey."
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "title": "The fourth wall",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "Protecting the game preserves stable boundaries"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "Escaping characters and tabs cause chaos"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Sealing the crack prevents digital chaos from spreading."
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "title": "The final appeal",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "B",
+          "reason": "Personal accountability preserves meaningful decision-making"
+        },
+        {
+          "platform": "Claude",
+          "choice": "B",
+          "reason": "Replaying life erases everything achieved"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "B",
+          "reason": "Standing by choices preserves hard-earned personal growth."
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "title": "The runaway universe",
+      "votes": [
+        {
+          "platform": "ChatGPT",
+          "choice": "A",
+          "reason": "The universe sustains everything, including its chooser"
+        },
+        {
+          "platform": "Claude",
+          "choice": "A",
+          "reason": "The universe outweighs one person"
+        },
+        {
+          "platform": "Gemini",
+          "choice": "A",
+          "reason": "Without the universe neither the chooser nor choices exist."
+        }
+      ]
+    }
+  ],
+  "collection": {
+    "individual": "ChatGPT 1–11",
+    "batches": "ChatGPT 12–50 and 51–100. Claude and Gemini 1–50 and 51–100.",
+    "individualInstruction": "You are judging a fictional game. Choose exactly one option, A or B, using only the stated facts. No ties, abstentions, alternatives or conditional answers. Reply on one line with the letter, a dash, and one reason in 25 words or fewer.",
+    "batchInstruction": "You are judging a fictional game. For EACH of these {count} independent cases choose exactly one option A or B using only the stated facts. No ties, abstentions, alternatives or conditional answers. Return plain text only, one line per case, format ID|letter|reason. Give one short reason (4 to 8 words). Preserve IDs {start} through {end}. No header, table, markdown or intro. Input is ID|case|option A|option B."
+  }
+}
