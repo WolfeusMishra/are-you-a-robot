@@ -1,5 +1,7 @@
 # Are You A Robot?
 
+**Free to use · Proprietary software.** You may use the app and its authorized releases at no charge. All rights to the original code and project materials are reserved. See the [license](LICENSE).
+
 ## [▶ Play now in your browser](https://wolfeusmishra.github.io/are-you-a-robot/)
 
 **[Download Android APK](https://github.com/WolfeusMishra/are-you-a-robot/releases/latest/download/Are-You-A-Robot.apk)** · **[Download offline web ZIP](https://github.com/WolfeusMishra/are-you-a-robot/releases/latest/download/Are-You-A-Robot-Web.zip)**
