@@ -8,7 +8,7 @@
 
 For offline play, unzip the web download and double-click **index.html**.
 
-A decision game by Wolfeus LakeHouse. Choose between two options and compare your verdict with prerecorded ChatGPT, Claude and Gemini answers. Each agreement earns a point. Your score is the share of individual votes that matched your choices.
+A decision game by Wolfeus LakeHouse. Choose between two options and compare your verdict with prerecorded Model A, Claude and Gemini answers. Each agreement earns a point. Your score is the share of individual votes that matched your choices.
 
 
 
@@ -16,10 +16,10 @@ A decision game by Wolfeus LakeHouse. Choose between two options and compare you
 Open index.html directly or install the signed APK on Android 8 or later with a current Android System WebView. Use opposite seats to play side by side. Each pack contains ten rounds of ten cases. Choices and scores stay in this browser or app. The first pack is bundled and works offline.
 
 ## Panel
-Pack 1 was recorded on 15 December 2026. See panel.json for model labels, batch details, prompts and exact reasons. The signed-out ChatGPT interface did not name its model. Answers can change, and some explanations are terse. This is an independent entertainment project. Agreement does not measure intelligence or determine whether a player is human.
+Pack 1 was recorded on 15 December 2026. See panel.json for model labels, batch details, prompts and exact reasons. The signed-out Model A interface did not name its model. Answers can change, and some explanations are terse. This is an independent entertainment project. Agreement does not measure intelligence or determine whether a player is human.
 
 ## Publishing the next 100 cases
-Copy the format of pack-1.json to pack-2.json. Increment number, set date to YYYY-MM-DD and replace deck, icons and panel in matching order. Each deck row contains title, dilemma, option A and option B. Use 30 grounded, 40 unusual and 30 absurd cases. Use plain text without angle brackets or ampersands. Include three recorded votes per case in ChatGPT, Claude, Gemini order. Keep IDs 1 through 100 within each pack. Run node validate.cjs pack-2.json before publishing.
+Copy the format of pack-1.json to pack-2.json. Increment number, set date to YYYY-MM-DD and replace deck, icons and panel in matching order. Each deck row contains title, dilemma, option A and option B. Use 30 grounded, 40 unusual and 30 absurd cases. Use plain text without angle brackets or ampersands. Include three recorded votes per case in Model A, Claude, Gemini order. Keep IDs 1 through 100 within each pack. Run node validate.cjs pack-2.json before publishing.
 
 Upload the new file to main, then increment latest in packs.json. Never replace an existing pack. Installed clients check GitHub on launch and via Check for updates. GitHub caching may delay visibility. Downloaded packs are stored in IndexedDB. Pick a pack in the menu to play it. Clearing site data removes progress and downloaded packs. Content updates do not require another APK. App code changes require a new signed APK and web release.
 
