@@ -1,4 +1,4 @@
-const names=['ChatGPT','Claude','Gemini']
+const names=['Model A','Claude','Gemini']
 function validPack(p,num){
  const safe=v=>typeof v==='string'&&v.trim().length>0&&v.length<=800&&!/[<>&]/.test(v)
  return p?.number===num&&Number.isSafeInteger(num)&&num>1&&/^\d{4}-\d\d-\d\d$/.test(p.date)&&
